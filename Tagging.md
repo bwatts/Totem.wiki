@@ -1,0 +1,1 @@
+Attach structured metadata to objects

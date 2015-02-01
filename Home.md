@@ -1,5 +1,9 @@
 Welcome to the wiki home of Totem! There is some cool stuff in here - check out these examples and dig in to find out more.
 
+* [Text](https://github.com/bwatts/Totem/wiki#text)
+* [Expectations](https://github.com/bwatts/Totem/wiki#expectations)
+* [Tagging](https://github.com/bwatts/Totem/wiki#tagging)
+
 # [Text](https://github.com/bwatts/Totem/wiki/Text)
 
 ```csharp

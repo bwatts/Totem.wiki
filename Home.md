@@ -61,6 +61,7 @@ Console.Write(Text.of("x =") + 7 + Text.Line + "y = " + true);
 | y = True
 ```
 
-
-
 # [Expectations](https://github.com/bwatts/Totem/wiki/Expectations)
+
+# [Tagging](https://github.com/bwatts/Totem/wiki/Tagging)
+

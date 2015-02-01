@@ -29,6 +29,7 @@ example = example
 // Implicit conversion to string
 
 Console.Write(example);
+
 | Some text
 | Other text
 | Formatted: x = 5
@@ -53,14 +54,17 @@ Text actionText = action;
 // Operators
 
 Console.Write("x = " + Text.Of(5));
+
 | x = 5
 
 // One Text operation converts an entire expression to Text
 
 Console.Write(Text.Of("x = ") + 6);
+
 | x = 6
 
 Console.Write(Text.of("x =") + 7 + Text.Line + "y = " + true);
+
 | x = 7
 | y = True
 ```
